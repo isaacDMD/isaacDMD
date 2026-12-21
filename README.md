@@ -46,7 +46,7 @@ I'm a Computer Science student splitting my time between **web** and **desktop**
 ```text
 📍 Lomé, Togo
 🎓 Étudiant en Informatique
-🔭 J'explore : RAG, outils IA-assistés, Laravel, Vue
+🔭 J'explore : RAG, outils IA-assistés, Laravel, Vue, FastAPi, Springboot, Angular
 🤝 Ouvert aux échanges, collabs, et opportunités
 ```
 
